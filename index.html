@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Student Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Student registration</h1>
+
+    <form id="reg" action="submit.php" method="post">
+      <label>Full name
+        <input name="name" required minlength="3">
+      </label>
+      <label>Email
+        <input type="email" name="email" required>
+      </label>
+      <label>Mobile (10 digits)
+        <input name="phone" pattern="[0-9]{10}" required>
+      </label>
+      <label>Date of birth
+        <input type="date" name="dob" required>
+      </label>
+      <label>Gender
+        <select name="gender" required>
+          <option value="">Select</option>
+          <option>Female</option>
+          <option>Male</option>
+          <option>Other</option>
+        </select>
+      </label>
+      <label>Branch
+        <select name="branch" required>
+          <option value="">Select</option>
+          <option>CSE</option>
+          <option>ISE</option>
+          <option>ECE</option>
+          <option>EEE</option>
+          <option>Mechanical</option>
+          <option>Civil</option>
+        </select>
+      </label>
+      <label>Semester
+        <input type="number" name="semester" min="1" max="8" required>
+      </label>
+      <label>Address
+        <textarea name="address" rows="3" required></textarea>
+      </label>
+      <button>Register</button>
+    </form>
+
+    <div id="result" aria-live="polite"></div>
+  </main>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
